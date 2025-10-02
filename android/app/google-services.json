@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492638838288",
+    "project_id": "bookin-34f38",
+    "storage_bucket": "bookin-34f38.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492638838288:android:3250b9c5f204e5efb2f495",
+        "android_client_info": {
+          "package_name": "com.example.book_in"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5OdZAvxPZJvBbMJpZpiy-awfshJLMLGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
